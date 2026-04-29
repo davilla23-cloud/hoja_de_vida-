@@ -6,7 +6,7 @@ padding:0;
 }
 
 
-/* HOJA */
+
 
 .hoja{
 max-width:900px;
@@ -20,7 +20,7 @@ box-shadow:0 0 20px rgba(0,0,0,.15);
 
 
 
-/* MENU */
+
 
 nav{
 background:#1e3a5f;
@@ -51,7 +51,7 @@ color:#87cefa;
 
 
 
-/* HEADER */
+
 
 header{
 background:white;
@@ -76,7 +76,7 @@ color:#1e3a5f;
 
 
 
-/* SECCIONES */
+
 
 section{
 background:white;
@@ -99,7 +99,7 @@ margin-top:20px;
 
 
 
-/* FORTALEZAS */
+
 
 .fortalezas{
 display:flex;
@@ -116,7 +116,7 @@ border-radius:12px;
 
 
 
-/* BARRAS */
+
 
 .barra{
 background:#ddd;
@@ -155,7 +155,7 @@ border-radius:20px;
 
 
 
-/* TIMELINE */
+
 
 .timeline{
 border-left:4px solid #1e3a5f;
@@ -168,7 +168,7 @@ margin-bottom:25px;
 
 
 
-/* DOS COLUMNAS */
+
 
 .dos-columnas{
 display:flex;
@@ -178,7 +178,7 @@ justify-content:space-between;
 
 
 
-/* REDES */
+
 
 section a{
 text-decoration:none;
@@ -188,7 +188,7 @@ font-weight:bold;
 
 
 
-/* BOTON CV */
+
 
 .cv{
 text-align:center;
@@ -209,7 +209,7 @@ background:#16304d;
 
 
 
-/* FORMULARIO */
+
 
 form{
 display:flex;
@@ -241,7 +241,7 @@ background:#16304d;
 
 
 
-/* FOOTER */
+
 
 footer{
 background:#1e3a5f;
@@ -253,7 +253,7 @@ margin-top:30px;
 
 
 
-/* RESPONSIVE */
+
 
 @media(max-width:768px){
 
