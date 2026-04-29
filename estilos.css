@@ -1,0 +1,269 @@
+body{
+background:#d9d9d9;
+font-family:Arial, sans-serif;
+margin:0;
+padding:0;
+}
+
+
+/* HOJA */
+
+.hoja{
+max-width:900px;
+margin:30px auto;
+background:white;
+padding:0;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 0 20px rgba(0,0,0,.15);
+}
+
+
+
+/* MENU */
+
+nav{
+background:#1e3a5f;
+padding:18px;
+margin:25px;
+border-radius:15px;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+gap:40px;
+padding:0;
+margin:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#87cefa;
+}
+
+
+
+/* HEADER */
+
+header{
+background:white;
+text-align:center;
+padding:35px;
+margin:25px;
+border-radius:15px;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+header img{
+width:160px;
+border-radius:50%;
+margin-bottom:20px;
+box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+h1{
+font-size:34px;
+color:#1e3a5f;
+}
+
+
+
+/* SECCIONES */
+
+section{
+background:white;
+margin:25px;
+padding:25px;
+border-radius:15px;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+h2{
+color:#1e3a5f;
+border-bottom:2px solid #1e3a5f;
+padding-bottom:8px;
+}
+
+h3{
+color:#1e3a5f;
+margin-top:20px;
+}
+
+
+
+/* FORTALEZAS */
+
+.fortalezas{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:#eef3f8;
+padding:20px;
+margin-top:15px;
+border-radius:12px;
+}
+
+
+
+/* BARRAS */
+
+.barra{
+background:#ddd;
+height:20px;
+border-radius:20px;
+margin-bottom:20px;
+}
+
+.html{
+width:90%;
+height:20px;
+background:green;
+border-radius:20px;
+}
+
+.css{
+width:85%;
+height:20px;
+background:blue;
+border-radius:20px;
+}
+
+.js{
+width:75%;
+height:20px;
+background:orange;
+border-radius:20px;
+}
+
+.git{
+width:70%;
+height:20px;
+background:purple;
+border-radius:20px;
+}
+
+
+
+/* TIMELINE */
+
+.timeline{
+border-left:4px solid #1e3a5f;
+padding-left:25px;
+}
+
+.evento{
+margin-bottom:25px;
+}
+
+
+
+/* DOS COLUMNAS */
+
+.dos-columnas{
+display:flex;
+gap:50px;
+justify-content:space-between;
+}
+
+
+
+/* REDES */
+
+section a{
+text-decoration:none;
+color:#1e3a5f;
+font-weight:bold;
+}
+
+
+
+/* BOTON CV */
+
+.cv{
+text-align:center;
+}
+
+.boton{
+background:#1e3a5f;
+color:white;
+padding:15px 30px;
+border-radius:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.boton:hover{
+background:#16304d;
+}
+
+
+
+/* FORMULARIO */
+
+form{
+display:flex;
+flex-direction:column;
+}
+
+input,
+textarea{
+margin:12px 0;
+padding:12px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+margin-top:15px;
+padding:14px;
+background:#1e3a5f;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#16304d;
+}
+
+
+
+/* FOOTER */
+
+footer{
+background:#1e3a5f;
+color:white;
+text-align:center;
+padding:18px;
+margin-top:30px;
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.dos-columnas{
+flex-direction:column;
+}
+
+nav ul{
+flex-direction:column;
+gap:15px;
+}
+
+}
